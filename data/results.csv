@@ -1,0 +1,11 @@
+metric,value,unit,market_rank,overall_snapshot_rank,evidence
+initial_equity,200000,simulated_USD,,,course_instructions
+pass_threshold,400000,simulated_USD,,,course_instructions
+final_equity,6491893,simulated_USD,1,3,score_photo
+net_income,972451,simulated_USD,1,9,score_photo
+sales_revenue,2743400,simulated_USD,1,81,score_photo
+units_produced,9838,units,1,82,score_photo
+second_market_equity,1924703,simulated_USD,2,,score_photo
+quarters,12,quarters,,,course_instructions
+reported_final_rank,4,rank,,,participant_report
+cohort_enrollment,423,students,,,participant_report
