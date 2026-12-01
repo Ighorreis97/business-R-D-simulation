@@ -24,7 +24,7 @@ The course instructions identify total equity as the sole winning metric. The ph
 
 ## Results: value creation versus volume
 
-![Final reported leaderboard positions](images/ranking-comparison.svg)
+![Final reported leaderboard positions](images/final-rank-percentages.svg)
 
 | Metric | LiftOff result | Rank in five-company market | Final overall rank (reported) | Top share of cohort |
 | --- | ---: | ---: | ---: | ---: |
