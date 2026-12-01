@@ -24,16 +24,16 @@ The course instructions identify total equity as the sole winning metric. The ph
 
 ## Results: value creation versus volume
 
-![Leaderboard positions at the time of the photographs](images/ranking-comparison.svg)
+![Final reported leaderboard positions](images/ranking-comparison.svg)
 
-| Metric | LiftOff result | Rank in five-company market | Overall leaderboard snapshot |
+| Metric | LiftOff result | Rank in five-company market | Final overall rank (reported) |
 | --- | ---: | ---: | ---: |
-| Total equity | $6,491,893 | 1 | 3 |
-| Net income | $972,451 | 1 | 9 |
-| Revenue from sales | $2,743,400 | 1 | 81 |
-| Units produced | 9,838 | 1 | 82 |
+| Total equity | $6,491,893 | 1 | **4** |
+| Net income | $972,451 | 1 | **12** |
+| Revenue from sales | $2,743,400 | 1 | 98 |
+| Units produced | 9,838 | 1 | 97 |
 
-The market consisted of LiftOff and four computer-controlled competitors. The overall leaderboard compares companies across the simulation; it is distinct from the five-company market ranking.
+The market consisted of LiftOff and four computer-controlled competitors. The overall leaderboard compares companies across the simulation; it is distinct from the five-company market ranking. The final overall positions (4, 12, 98 and 97) were reported by the participant after the photographs, which recorded interim positions of 3, 9, 81 and 82 respectively.
 
 ## Business interpretation
 
@@ -56,7 +56,7 @@ These figures describe outcomes, not a causal explanation of the decisions that 
 - [Calculations, interpretation and evidence notes](docs/analysis.md)
 - [Reproduce the calculated metrics](analysis.py)
 
-Charts are reconstructed from the supplied score photographs and course instructions. They are not a quarterly time series or newly executed simulation. All dollar values represent simulated results, not actual revenue, investment returns or a real company.
+Charts are reconstructed from the supplied score photographs, course instructions and participant-reported final rankings. They are not a quarterly time series or newly executed simulation. All dollar values represent simulated results, not actual revenue, investment returns or a real company.
 
 ## Academic context
 
