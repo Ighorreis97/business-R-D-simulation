@@ -26,14 +26,14 @@ The course instructions identify total equity as the sole winning metric. The ph
 
 ![Final reported leaderboard positions](images/ranking-comparison.svg)
 
-| Metric | LiftOff result | Rank in five-company market | Final overall rank (reported) |
-| --- | ---: | ---: | ---: |
-| Total equity | $6,491,893 | 1 | **4** |
-| Net income | $972,451 | 1 | **12** |
-| Revenue from sales | $2,743,400 | 1 | 98 |
-| Units produced | 9,838 | 1 | 97 |
+| Metric | LiftOff result | Rank in five-company market | Final overall rank (reported) | Top share of cohort |
+| --- | ---: | ---: | ---: | ---: |
+| Total equity | $6,491,893 | 1 | **4 / 423** | **Top 0.95%** |
+| Net income | $972,451 | 1 | **12 / 423** | **Top 2.84%** |
+| Revenue from sales | $2,743,400 | 1 | 98 / 423 | Top 23.17% |
+| Units produced | 9,838 | 1 | 97 / 423 | Top 22.93% |
 
-The market consisted of LiftOff and four computer-controlled competitors. The overall leaderboard compares companies across the simulation; it is distinct from the five-company market ranking. The final overall positions (4, 12, 98 and 97) were reported by the participant after the photographs, which recorded interim positions of 3, 9, 81 and 82 respectively.
+The market consisted of LiftOff and four computer-controlled competitors. The overall leaderboard compares companies across the simulation; it is distinct from the five-company market ranking. The final overall positions (4, 12, 98 and 97) were reported by the participant after the photographs, which recorded interim positions of 3, 9, 81 and 82 respectively. Percentages use final rank divided by the reported course enrollment of 423, not a separately verified count of completed simulations.
 
 ## Business interpretation
 
