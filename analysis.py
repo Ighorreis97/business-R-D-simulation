@@ -15,7 +15,7 @@ print(f"Equity multiplier: {final / initial:.2f}x")
 print(f"Equity increase: {(final / initial - 1) * 100:,.2f}%")
 print(f"Pass threshold multiple: {final / values['pass_threshold']:.2f}x")
 print(f"Local market equity ratio: {final / values['second_market_equity']:.2f}x")
-print(f"Reported rank / enrolled cohort: {values['reported_final_rank'] / values['cohort_enrollment'] * 100:.3f}%")
+print(f"Final equity rank / enrolled cohort: {values['final_equity_rank'] / values['cohort_enrollment'] * 100:.3f}%")
 
 print("\nFinal ranks relative to course enrollment:")
 for row in rows:
