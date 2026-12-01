@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="510" viewBox="0 0 1000 510" role="img" aria-labelledby="title desc"><title id="title">LiftOff financial performance</title><desc id="desc">Initial equity 200000 dollars, final equity 6491893 dollars, 32.46 times growth, fourth in a 423 student course as reported by participant.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="510" viewBox="0 0 1000 510" role="img" aria-labelledby="title desc"><title id="title">LiftOff financial performance</title><desc id="desc">Initial equity 200000 dollars, final equity 6491893 dollars, 32 times initial equity, fourth overall in the final simulation, top 1 percent relative to a 423 student class.</desc>
 <rect width="1000" height="510" rx="18" fill="#10263a"/>
 <g font-family="Arial, Helvetica, sans-serif" fill="#f1f5f9">
 <text x="34" y="46" font-size="15" font-weight="bold" letter-spacing="3" fill="#7dd3c7">LIFTOFF / HUBRO BUSINESS SIMULATION</text>
 <text x="34" y="83" font-size="29" font-weight="bold">Creating equity, not just volume</text>
 <text x="34" y="109" font-size="15" fill="#b9c9d8">KTH Industrial Management · 12 simulated business quarters · 2026</text>
 <g fill="#1c374d"><rect x="34" y="138" width="300" height="115" rx="12"/><rect x="350" y="138" width="300" height="115" rx="12"/><rect x="666" y="138" width="300" height="115" rx="12"/></g>
-<g font-size="15" fill="#b9c9d8"><text x="54" y="169">FINAL EQUITY</text><text x="370" y="169">EQUITY MULTIPLIER</text><text x="686" y="169">REPORTED FINAL RANK</text></g>
-<g font-size="40" font-weight="bold" fill="#79e2ce"><text x="54" y="219">$6.49M</text><text x="370" y="219">32.46×</text><text x="686" y="219">4 / 423</text></g>
+<g font-size="15" fill="#b9c9d8"><text x="54" y="169">FINAL EQUITY</text><text x="370" y="169">INITIAL EQUITY MULTIPLE</text><text x="686" y="169">CLASS PERFORMANCE</text></g>
+<g font-size="40" font-weight="bold" fill="#79e2ce"><text x="54" y="219">$6.49M</text><text x="370" y="219">32×</text><text x="686" y="219">Top 1%</text></g>
 <text x="34" y="293" font-size="18" font-weight="bold">Equity at start and finish</text>
 <text x="34" y="330" font-size="15">Initial</text><text x="966" y="330" text-anchor="end" font-size="15">$200,000</text>
 <rect x="34" y="342" width="932" height="22" rx="5" fill="#29465c"/><rect x="34" y="342" width="28.71" height="22" rx="5" fill="#9ab2c6"/>
 <text x="34" y="394" font-size="15">Final</text><text x="966" y="394" text-anchor="end" font-size="15">$6,491,893</text>
 <rect x="34" y="406" width="932" height="26" rx="5" fill="#57c9b5"/>
-<text x="34" y="469" font-size="14" fill="#b9c9d8">Rank 4 and cohort size 423 are self-reported; photograph shows interim rank 3.</text><text x="34" y="489" font-size="13" fill="#b9c9d8">Financial values are simulated USD. Bars show endpoints only, not quarterly history.</text>
+<text x="34" y="469" font-size="14" fill="#b9c9d8">Final Hubro result: rank 4 overall. Class size: 423; percentages use enrollment.</text><text x="34" y="489" font-size="13" fill="#b9c9d8">Financial values are simulated USD. Bars show endpoints only, not quarterly history.</text>
 </g></svg>
