@@ -12,13 +12,13 @@ The ME1003 Autumn 2026 instructions specify an individual online business simula
 | Lead over second company in local market | 6,491,893 / 1,924,703 | 3.37× |
 | Reported rank as share of enrolled cohort | 4 / 423 × 100 | 0.946% |
 
-The course cohort is not a verified count of completed simulations. The snapshot explicitly notes that overall rankings continue to update as participants finish; interim rank 3 is directly observed, while final rank 4 is reported by the participant.
+The course cohort is not a verified count of completed simulations. The snapshot explicitly notes that overall rankings continue to update as participants finish; the photographs directly show interim ranks of 3, 9, 81 and 82 for equity, net income, sales revenue and units produced. The participant subsequently reported final positions of 4, 12, 98 and 97 respectively. Both sets are preserved in the CSV; the main chart presents the reported final positions.
 
 ## Interpretation and limitations
 The final equity rank is stronger than the sales and production ranks, illustrating the difference between financial value and volume metrics. This does not establish a causal strategy or prove higher margins, returns on capital or superior efficiency. The exact reporting periods of displayed income, sales and production values are not specified by the photographs, so no profit margin or cumulative sales claim is calculated. No invented quarterly data is used. Individual competitor names are omitted for privacy.
 
 ## Evidence register
 - Course document: ME1003 – Instruction Hubro Simulation, autumn 2026, pp. 1–2.
-- Four participant-supplied photographs: total equity, net income, revenue from sales, and units produced. The final equity and four snapshot ranks are transcribed in the CSV.
-- Participant confirmation: LiftOff was their company, final rank fourth, course cohort 423 students.
+- Four participant-supplied photographs: total equity, net income, revenue from sales, and units produced. The financial values and four snapshot ranks are transcribed in the CSV.
+- Participant confirmation: LiftOff was their company, final overall ranks 4 (equity), 12 (net income), 98 (sales revenue) and 97 (units produced); course cohort 423 students.
 - Original photographs include other students' names and are not reproduced here.
