@@ -32,7 +32,7 @@ The course instructions identify total equity as the sole winning metric. The fi
 | Revenue from sales | $2,743,400 | 1 | 98 / 423 | Top 23.17% |
 | Units produced | 9,838 | 1 | 97 / 423 | Top 22.93% |
 
-The market consisted of LiftOff and four computer-controlled competitors. The overall leaderboard compares companies across the simulation; it is distinct from the five-company market ranking. The final score screenshots document all four positions (4, 12, 98 and 97). Earlier photographs captured interim positions of 3, 9, 81 and 82. Percentages use final rank divided by course enrollment of 423, not a separately verified count of completed simulations.
+The market consisted of LiftOff and four computer-controlled competitors. The overall leaderboard compares companies across the simulation; it is distinct from the five-company market ranking. The final score screenshots document all four positions (4, 12, 98 and 97). Percentages are calculated relative to the 423-student class.
 
 ## Business interpretation
 
