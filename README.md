@@ -2,11 +2,11 @@
 
 [Engineering portfolio](https://github.com/Ighorreis97) · KTH Royal Institute of Technology · ME1003 Industrial Management · Autumn 2026
 
-**Individual business simulation · Strategic decision-making · Financial performance · Competitive analysis**
+**Top 1% of my class · 32× initial equity · Individual business simulation**
 
 I managed LiftOff in the Hubro Business Simulation, a competitive virtual market in which each participant operated a company over 12 business quarters. The objective was to maximize final equity rather than simply maximize sales or production.
 
-![LiftOff performance dashboard](images/performance-dashboard.svg)
+![LiftOff performance dashboard: top 1% of class and 32× initial equity](images/liftoff-highlights.svg)
 
 ## Executive summary
 
@@ -14,26 +14,25 @@ I managed LiftOff in the Hubro Business Simulation, a competitive virtual market
 | --- | ---: |
 | Initial simulated equity | $200,000 |
 | Final simulated equity | **$6,491,893** |
-| Equity multiplier | **32.46×** |
-| Increase in equity | **3,145.95%** |
-| Final course ranking (self-reported) | **4th in a 423-student cohort (top 1% of cohort)** |
+| Equity multiplier | **32×** (32.46× precisely) |
+| Final simulation ranking | **Top 1% of class (4th overall)** |
 | Simulation horizon | 12 quarters |
 | Individual market position | **1st in all four displayed metrics** |
 
-The course instructions identify total equity as the sole winning metric. The photographed leaderboard showed LiftOff in third place while the rankings were still updating; the final fourth-place result and course enrollment of 423 are self-reported. The number of completed submissions is not independently established.
+The course instructions identify total equity as the sole winning metric. The final Hubro Game Over summary, exported on 1 December 2026, confirms fourth place overall, first place in the individual market and final equity of $6,491,893. The top-1% figure uses the class enrollment of 423 students; the number of completed simulations is not independently established.
 
 ## Results: value creation versus volume
 
-![Final reported leaderboard positions](images/final-rank-percentages.svg)
+![Final leaderboard positions](images/final-rank-percentages.svg)
 
-| Metric | LiftOff result | Rank in five-company market | Final overall rank (reported) | Top share of cohort |
+| Metric | LiftOff result | Rank in five-company market | Final overall rank | Top share of cohort |
 | --- | ---: | ---: | ---: | ---: |
 | Total equity | $6,491,893 | 1 | **4 / 423** | **Top 0.95%** |
 | Net income | $972,451 | 1 | **12 / 423** | **Top 2.84%** |
 | Revenue from sales | $2,743,400 | 1 | 98 / 423 | Top 23.17% |
 | Units produced | 9,838 | 1 | 97 / 423 | Top 22.93% |
 
-The market consisted of LiftOff and four computer-controlled competitors. The overall leaderboard compares companies across the simulation; it is distinct from the five-company market ranking. The final overall positions (4, 12, 98 and 97) were reported by the participant after the photographs, which recorded interim positions of 3, 9, 81 and 82 respectively. Percentages use final rank divided by the reported course enrollment of 423, not a separately verified count of completed simulations.
+The market consisted of LiftOff and four computer-controlled competitors. The overall leaderboard compares companies across the simulation; it is distinct from the five-company market ranking. The final score screenshots document all four positions (4, 12, 98 and 97). Earlier photographs captured interim positions of 3, 9, 81 and 82. Percentages use final rank divided by course enrollment of 423, not a separately verified count of completed simulations.
 
 ## Business interpretation
 
@@ -56,7 +55,7 @@ These figures describe outcomes, not a causal explanation of the decisions that 
 - [Calculations, interpretation and evidence notes](docs/analysis.md)
 - [Reproduce the calculated metrics](analysis.py)
 
-Charts are reconstructed from the supplied score photographs, course instructions and participant-reported final rankings. They are not a quarterly time series or newly executed simulation. All dollar values represent simulated results, not actual revenue, investment returns or a real company.
+Charts are reconstructed from the final Hubro export, score screenshots and course instructions. They are not a quarterly time series or newly executed simulation. All dollar values represent simulated results, not actual revenue, investment returns or a real company.
 
 ## Academic context
 
