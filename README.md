@@ -49,6 +49,10 @@ These figures describe outcomes, not a causal explanation of the decisions that 
 - Competitive performance and an interest in evaluating trade-offs.
 - Applying the same performance-oriented mindset used in my engineering projects to a business environment.
 
+## Retrospective: decisions still to document
+
+A complete strategy retrospective requires the original decision records or the author's recollection, clearly identified as such. Useful questions include: Which objective guided pricing and capacity choices? How were R&D and production investments timed? What trade-offs were made between cash, debt and growth? Which decisions changed after competitor feedback? What would be done differently? The existing results show financial outcomes; they do not establish which individual decisions caused those outcomes.
+
 ## Evidence and reproducibility
 
 - [Performance data (CSV)](data/results.csv)
